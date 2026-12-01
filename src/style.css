@@ -32,3 +32,19 @@ footer { max-width: 720px; margin: 0 auto; padding: 0 22px 40px; color: var(--in
 .card span { color: var(--ink-2); font-size: 15px; }
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 6px; }
 .pill.soon { background: var(--wash); color: var(--teal-ink); }
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 18px 0 8px; }
+.badges .pill { margin: 0; }
+.store img { display: block; height: 50px; width: auto; }
+.store:focus-visible { border-radius: 10px; }
+.shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 10px 2px 16px; margin: 8px 0 4px; }
+.shots img { width: 100%; height: auto; border-radius: 24px; box-shadow: 0 10px 24px rgba(23,74,70,0.16); scroll-snap-align: start; }
+.small { color: var(--ink-2); font-size: 15px; }
+.facts li { margin: 8px 0; }
+.legal { font-size: 12px; }
+.brand { white-space: nowrap; }
+@media (max-width: 430px) {
+  .top { gap: 12px; padding: 22px 18px 24px; }
+  .top svg { width: 48px; height: 48px; }
+  .brand { font-size: 20px; }
+  .nav { gap: 10px; font-size: 14px; }
+}
