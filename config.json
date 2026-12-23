@@ -6,5 +6,13 @@
   "effective": "30 November 2026",
   "domain": "",
   "site": "https://bhalpunia.github.io/gulp-and-plop/",
-  "app_id": "6841187938"
+  "app_id": "6841187938",
+  "provider_token": "128428125",
+  "product_pages": {
+    "family": "58afb69a-18bb-4ac0-b240-ada50922de42",
+    "bottles": "fcca7742-a1f9-4f68-a572-73e6abee4d6d",
+    "breast": "97662da9-7214-44d7-8799-1a044edb80ac",
+    "health": "9096d906-6fcd-435a-bcb1-83f1308cc031",
+    "nappies": "81cf26d4-2421-4bbe-96d3-95bf927f77f8"
+  }
 }

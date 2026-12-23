@@ -70,28 +70,64 @@ footer { max-width: 720px; margin: 0 auto; padding: 0 22px 40px; color: var(--in
   .brand { font-size: 20px; }
   .nav { gap: 10px; font-size: 14px; }
 }
+/* stories */
+.crumb { margin: 22px 0 0; font-size: 15px; }
+.crumb a { text-decoration: none; }
+.post h1 { margin-top: 6px; }
+.post .date { margin-top: 6px; font-size: 15px; }
+.post h2 { margin-top: 34px; }
+.post li { margin: 8px 0; }
+.rules, .steps { padding-left: 24px; }
+figure { margin: 22px 0 26px; }
+figure img { display: block; height: auto; }
+figure.phone img { width: min(300px, 100%); border-radius: 26px; box-shadow: 0 10px 24px rgba(23,74,70,0.16); }
+figure.wide img { width: 100%; border-radius: 22px; box-shadow: 0 10px 24px rgba(23,74,70,0.12); }
+figcaption { color: var(--ink-2); font-size: 15px; font-weight: 650; margin-top: 10px; }
+.pair { display: flex; flex-wrap: wrap; gap: 0 18px; }
+.pair figure { flex: 1 1 220px; max-width: 300px; }
+.note { color: var(--ink-2); font-size: 15px; padding: 14px 16px; border-radius: 16px; background: var(--surface); border: 1.5px solid var(--line); }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 34px 0 10px; padding: 18px; border-radius: 20px; background: var(--wash); }
+.get p { margin: 0; font-weight: 750; }
+.next h2 { margin-top: 40px; }
+.story-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); margin: 14px 0 10px; }
+.story-card { display: flex; flex-direction: column; background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; overflow: hidden; text-decoration: none; color: var(--ink); transition: border-color .15s ease, transform .15s ease; }
+.story-card:hover { border-color: var(--teal); transform: translateY(-2px); }
+.story-card img { width: 100%; height: auto; display: block; aspect-ratio: 1200 / 630; }
+.story-text { display: block; padding: 12px 14px 14px; }
+.story-text b { display: block; font-size: 17px; line-height: 1.3; margin-bottom: 4px; color: var(--ink); }
+.story-text span { display: block; color: var(--ink-2); font-size: 15px; font-weight: 600; line-height: 1.45; }
+.story-card.featured { grid-column: 1 / -1; }
+.story-card.featured b { font-size: 22px; }
+@media (min-width: 640px) {
+  .story-card.featured { flex-direction: row; }
+  .story-card.featured img { width: 58%; }
+  .story-card.featured .story-text { align-self: center; padding: 18px 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .story-card { transition: none; } .story-card:hover { transform: none; } }
 
 </style>
 </head>
 <body>
 <header><div class="top"><a href="/gulp-and-plop/" aria-label="Gulp and Plop home"><svg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 360 360' width='64' height='64' aria-hidden='true'><defs></defs><g stroke='#FFFFFF' stroke-width='26' stroke-linejoin='round' fill='#FFFFFF'><path d='M52 326 C56 294 94 270 174 270 C254 270 292 294 296 326 Q297 338 284 338 H64 Q51 338 52 326 Z' fill='#FFFFFF'/><circle cx='58' cy='182' r='26' fill='#FFFFFF'/><circle cx='290' cy='182' r='26' fill='#FFFFFF'/><ellipse cx='174' cy='176' rx='122' ry='114' fill='#FFFFFF'/></g><g stroke='#FFFFFF' stroke-width='24' stroke-linecap='round' stroke-linejoin='round'><path d='M168 70 C150 52 160 26 184 30 C204 34 206 58 188 62 C176 64 172 52 182 48' fill='none' stroke='#FFFFFF' stroke-width='35' stroke-linecap='round'/></g><clipPath id='suit'><path d='M52 326 C56 294 94 270 174 270 C254 270 292 294 296 326 Q297 338 284 338 H64 Q51 338 52 326 Z'/></clipPath><path d='M52 326 C56 294 94 270 174 270 C254 270 292 294 296 326 Q297 338 284 338 H64 Q51 338 52 326 Z' fill='#2B8A82'/><g clip-path='url(#suit)'><rect x='40' y='284' width='270' height='9' fill='#FFFFFF' fill-opacity='0.45'/><rect x='40' y='306' width='270' height='9' fill='#FFFFFF' fill-opacity='0.45'/><rect x='40' y='328' width='270' height='9' fill='#FFFFFF' fill-opacity='0.45'/></g><path d='M128 276 C146 300 202 300 220 276' fill='none' stroke='#1C6760' stroke-width='9' stroke-linecap='round'/><circle cx='58' cy='182' r='26' fill='#F6D3B8'/><circle cx='290' cy='182' r='26' fill='#F6D3B8'/><circle cx='60' cy='184' r='12' fill='#E7B793'/><circle cx='288' cy='184' r='12' fill='#E7B793'/><ellipse cx='174' cy='176' rx='122' ry='114' fill='#F6D3B8'/><ellipse cx='174' cy='262' rx='70' ry='10' fill='#E7B793' fill-opacity='0.35'/><path d='M168 70 C150 52 160 26 184 30 C204 34 206 58 188 62 C176 64 172 52 182 48' fill='none' stroke='#7A4A2A' stroke-width='11' stroke-linecap='round'/><ellipse cx='104' cy='214' rx='24' ry='17' fill='#F08C84' fill-opacity='0.5'/><ellipse cx='244' cy='214' rx='24' ry='17' fill='#F08C84' fill-opacity='0.5'/><ellipse cx='126' cy='170' rx='11' ry='14' fill='#2A2230'/><circle cx='130' cy='165' r='4' fill='#FFFFFF'/><ellipse cx='222' cy='170' rx='11' ry='14' fill='#2A2230'/><circle cx='226' cy='165' r='4' fill='#FFFFFF'/><path d='M150 226 Q174 246 198 226' fill='none' stroke='#2A2230' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg></a><div class="brand">Gulp <span>&amp;</span> Plop</div>
-<nav class="nav" aria-label="Site"><a href="/gulp-and-plop/support/">Help</a><a href="/gulp-and-plop/privacy/">Privacy</a><a href="/gulp-and-plop/press/">Press</a></nav></div></header>
+<nav class="nav" aria-label="Site"><a href="/gulp-and-plop/stories/">Stories</a><a href="/gulp-and-plop/support/">Help</a><a href="/gulp-and-plop/press/">Press</a></nav></div></header>
 <main>
 <h1>Press</h1>
 <p class="hero-copy">Gulp &amp; Plop is a one-tap feed and nappy log for new parents: no account, no ads, no subscription, and the baby's own face tells you when they're getting hungry.</p>
-<p class="badges"><a class="store" href="https://apps.apple.com/app/id6841187938"><img src="/gulp-and-plop/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a><a class="pill" href="/gulp-and-plop/press/gulp-and-plop-press-kit.zip" download>Download the press kit</a></p>
+<p class="badges"><a class="store" href="https://apps.apple.com/app/apple-store/id6841187938?pt=128428125&amp;ct=site-press&amp;mt=8"><img src="/gulp-and-plop/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a><a class="pill" href="/gulp-and-plop/press/gulp-and-plop-press-kit.zip" download>Download the press kit</a></p>
 
 <h2>The story</h2>
 <p>Bhal Punia, a dad in Southampton, built Gulp &amp; Plop when his son was born. Every tracker the family tried wanted an account, a subscription or several taps to log a bottle, and with Bhal, his wife and the baby's grandma all doing feeds, they kept asking each other when he'd last eaten. So he made one shared log you can use one-handed at 3am.</p>
+<p>Bhal tells it in his own words in <a href="/gulp-and-plop/stories/why-i-built-gulp-and-plop/">Why I built Gulp &amp; Plop</a>, and the <a href="/gulp-and-plop/stories/">guides</a> walk through each part of the app.</p>
 
 <h2>Fast facts</h2>
 <ul class="facts">
-<li><b>What it is:</b> an iPhone app that logs bottles, breastfeeds and nappies in one tap and shares the log with the whole family.</li>
+<li><b>What it is:</b> an iPhone app that logs bottles, breastfeeds, nappies and sleep in one tap and shares the log with the whole family.</li>
 <li><b>Price:</b> free. Trends (weekly and monthly averages, lows and highs) is a one-off £0.99 after a 7-day free trial. No subscription and no ads.</li>
 <li><b>Privacy:</b> no account and no data collected. Families share the log through iCloud.</li>
 <li><b>Signature feature:</b> photos of the baby become stickers, cut out on the phone, that change with their mood as the next feed nears.</li>
 <li><b>Works on:</b> iPhone with iOS 17 or later, including iPhone Duo.</li>
 <li><b>Launched:</b> 1 December 2026, in 147 countries and regions.</li>
+<li><b>Latest version:</b> 1.4, 23 December 2026: each side of a breastfeed timed, quick times for nappies, and two panes on iPhone Duo.</li>
 </ul>
 
 <h2>Images</h2>
@@ -106,6 +142,6 @@ footer { max-width: 720px; margin: 0 auto; padding: 0 22px 40px; color: var(--in
 <p class="contact">For interviews, a walkthrough or anything else, email Bhal at <a href="mailto:bhal.punia@me.com">bhal.punia@me.com</a>.</p>
 
 </main>
-<footer>Gulp &amp; Plop is made by Bhalraj Punia. <a href="/gulp-and-plop/privacy/">Privacy</a> · <a href="/gulp-and-plop/support/">Help</a> · <a href="/gulp-and-plop/press/">Press</a> · <a href="mailto:bhal.punia@me.com">Email</a><br><span class="legal">Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</span></footer>
+<footer>Gulp &amp; Plop is made by Bhalraj Punia. <a href="/gulp-and-plop/stories/">Stories</a> · <a href="/gulp-and-plop/support/">Help</a> · <a href="/gulp-and-plop/privacy/">Privacy</a> · <a href="/gulp-and-plop/press/">Press</a> · <a href="mailto:bhal.punia@me.com">Email</a><br><span class="legal">Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</span></footer>
 </body>
 </html>
